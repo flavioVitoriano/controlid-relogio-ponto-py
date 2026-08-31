@@ -1,3 +1,5 @@
+
+
 ## Python rep IDCLASS 
 
 Criei esse código com o intuito de ajudar outras pessoas que se encontram na mesma situação que eu.
@@ -20,7 +22,7 @@ O código visa ajudar a conectar, importar e processar os dados AFD vindos de um
 * get_users_from_afds: retorna os usuarios existentes na lista de afds fornecida 
 	* get_users_from_afds(objeto_session, afds:list(AFD)) **retorna** list(User)
 * transform_afds: adiciona a coluna "funcionario" contendo o nome do mesmo a lista de afds (obs: ignora os afds em que os usuarios informados nao estiverem) 
-	* transform_afds(afds:list(AFD), users:list(User) **retorna** list(dict)
+	* transform_afds(afds:list(AFD), users:list(User)) **retorna** list(dict)
 * to_csv: transforma uma lista em um arquvio csv 
 	* to_csv(data: list(any), caminho_arquivo) **retorna** None
 
